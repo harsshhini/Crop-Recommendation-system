@@ -1,0 +1,73 @@
+{
+  "project": "Project No. 42: Smart Agriculture Crop Classification",
+  "title": "Explainable Multi-Task Smart Agriculture Analytics with Crop Suitability, Yield Estimation and Farm Profile Clustering",
+  "random_seed": 42,
+
+  "sources": {
+    "crop_recommendation": {
+      "file": "data/raw/Crop_recommendation.csv",
+      "official_source": "https://www.kaggle.com/datasets/atharvaingle/crop-recommendation-dataset",
+      "retrieved_from": "https://github.com/Gladiator07/Harvestify (dataset author's own repository, GPL-3.0), file Data-processed/crop_recommendation.csv",
+      "download_url": "https://raw.githubusercontent.com/Gladiator07/Harvestify/aac427c1dc6adbadd4d8f16e77e74d6e323d39a1/Data-processed/crop_recommendation.csv",
+      "pinned_commit": "aac427c1dc6adbadd4d8f16e77e74d6e323d39a1",
+      "sha256": "808e1d84a544647f1ab2fdae04f434b1842692d6be09eee18a5c2d43eb78d77c"
+    },
+    "district_production": {
+      "file": "data/raw/district_wise_crop_production_1997_2015.csv",
+      "official_source": "https://www.data.gov.in/catalog/district-wise-season-wise-crop-production-statistics-0",
+      "publisher": "Directorate of Economics and Statistics, Ministry of Agriculture & Farmers Welfare, Government of India (via Open Government Data Platform India)",
+      "license": "Government Open Data License - India (GODL)",
+      "retrieved_from": "https://github.com/Gladiator07/Harvestify, file Data-raw/raw_districtwise_yield_data.csv (unmodified mirror of the data.gov.in CSV)",
+      "download_url": "https://raw.githubusercontent.com/Gladiator07/Harvestify/aac427c1dc6adbadd4d8f16e77e74d6e323d39a1/Data-raw/raw_districtwise_yield_data.csv",
+      "pinned_commit": "aac427c1dc6adbadd4d8f16e77e74d6e323d39a1",
+      "sha256": "2c4493e6de51b54699255b25752ab40eaaec56d2eae8f5b4b3980eef4c214059"
+    },
+    "state_yield_supplementary": {
+      "file": "data/external_not_redistributed/crop_yield_in_indian_states.csv",
+      "source": "https://github.com/jainvandan7/crop-yield-ml",
+      "download_url": "https://raw.githubusercontent.com/jainvandan7/crop-yield-ml/a19133f1578a24eb6fcaeac255fcd03520757608/crop_yield_in_indian_states.csv",
+      "pinned_commit": "a19133f1578a24eb6fcaeac255fcd03520757608",
+      "sha256": "1d5a7362c990c37ca4a20ab1fff40ff44159bd8eded7c49b08857b0dd254efa8",
+      "redistribution": "Repository has no license file, so this CSV is NOT redistributed in the dataset ZIP; the notebook downloads it at run time. Only its state-year Annual_Rainfall column is used."
+    }
+  },
+
+  "classification": {
+    "features": ["N", "P", "K", "temperature", "humidity", "ph", "rainfall"],
+    "target": "label",
+    "split": {"train": 0.70, "validation": 0.15, "test": 0.15, "stratified": true},
+    "cv_folds": 5,
+    "model_selection_metric": "validation macro F1",
+    "deployment_rule": "Deploy the better of Random Forest / XGBoost (the TreeSHAP-compatible ensembles) if its validation macro F1 is within 0.005 of the overall best model; otherwise deploy the overall best. Rationale: tree ensembles support exact TreeSHAP explanations for the decision-support layer.",
+    "low_confidence_rule": "Flag a recommendation when the top-1 probability is below the threshold; threshold = largest value in {0.5,0.6,0.7,0.8} keeping validation coverage >= 90%."
+  },
+
+  "regression": {
+    "target": "yield_t_per_ha = Production (tonnes) / Area (hectares)",
+    "features": ["State_Name", "District_Name", "Crop", "Season", "Crop_Year", "log_area"],
+    "never_features": ["Production", "Yield"],
+    "excluded_crops_non_tonne_units": ["Coconut", "Cotton(lint)", "Kapas", "Jute", "Mesta", "Jute & mesta", "Sannhamp"],
+    "excluded_aggregate_rows": ["Total foodgrain", "Pulses total", "Oilseeds total"],
+    "drop_rows": ["Production missing", "Production == 0", "Area < 1 ha", "Crop_Year == 2015 (partial year: 562 rows vs ~14,000 in other years)"],
+    "outlier_rule": "Remove records whose log-yield lies more than 5 robust (MAD-scaled) deviations from the crop median, with medians/MADs computed from training years only. Test metrics are also reported WITHOUT this filter.",
+    "min_records_per_crop": 100,
+    "chronological_split": {"train_years": [1997, 2010], "validation_years": [2011, 2012], "test_years": [2013, 2014]},
+    "rainfall_ablation": "Join state-year Annual_Rainfall (mm) from the supplementary dataset on (State, Crop_Year); compare test metrics with and without it.",
+    "min_training_records_for_yield_estimate": 300,
+    "dashboard_yield_model_note": "ADDED AFTER THE FIRST RUN: the selected Random Forest is ~158 MB on disk, so the dashboard/decision layer uses the XGBoost regressor (similar test error, a few MB). Reported results still name Random Forest as the selected model."
+  },
+
+  "clustering": {
+    "agro_climatic": {"features": ["N", "P", "K", "temperature", "humidity", "ph", "rainfall"], "k_range": [2, 12], "labels_used_for_training": false},
+    "post_hoc_secondary_rule": "ADDED AFTER THE FIRST RUN: the silhouette optimum was k=2 for both clusterings, and for the agro-climatic data that split only isolates apple and grapes. A fine-grained solution is therefore also reported, chosen as the k >= 3 with the highest silhouette. It is labelled post hoc wherever it appears, and the k=2 optimum is still reported.",
+    "district_crop_portfolio": {"unit": "district", "features": "share of cultivated area by the 15 most widespread crops + Other, averaged over training years 1997-2010", "k_range": [2, 10]}
+  },
+
+  "robustness": {
+    "gaussian_noise_levels_fraction_of_train_std": [0.0, 0.05, 0.10, 0.20, 0.30],
+    "mcar_missing_rates": [0.0, 0.10, 0.20, 0.30],
+    "imputation": "training-set median (inside each pipeline)",
+    "repeats": 10,
+    "perturbation_applied_to": "test set only (models trained on clean data)"
+  }
+}

@@ -1,0 +1,10 @@
+step,rows_remaining,rows_removed
+Raw records,246091,0
+Drop missing Production,242361,3730
+Drop Production == 0,238838,3523
+Drop crops not measured in tonnes,227181,11657
+Drop aggregate rows,226314,867
+Drop Area < 1 ha,226304,10
+Drop partial year 2015,225749,555
+Keep crops with >= 100 training records,224240,1509
+Drop MAD outliers (|robust z| > 5),222911,1329

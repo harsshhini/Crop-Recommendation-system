@@ -1,0 +1,11 @@
+cluster,N,P,K,temperature,humidity,ph,rainfall,n_records,dominant_crops,n_crops_present,interpretation
+0,44.1,50.1,39.6,36.8,90.7,6.8,144.1,79,"papaya (58), orange (18), pigeonpeas (3)",3,"high temperature, humidity, rainfall"
+1,98.4,56.7,30.5,24.7,74.1,6.4,93.0,335,"banana (100), cotton (100), maize (99), coffee (28)",5,high N
+2,22.0,133.4,200.0,23.2,87.1,6.0,91.1,200,"apple (100), grapes (100)",2,"high P, K, humidity; low N, ph"
+3,19.9,17.6,28.3,23.4,92.4,6.4,132.5,283,"coconut (100), pomegranate (100), orange (80), papaya (3)",4,"high humidity, rainfall; low N, P"
+4,26.6,58.0,21.0,28.0,69.0,7.1,57.1,390,"blackgram (100), mungbean (100), lentil (96), mothbeans (58)",9,"high ph; low N, K, rainfall"
+5,99.9,17.4,50.2,27.1,88.8,6.4,37.7,200,"muskmelon (100), watermelon (100)",2,"high N, humidity; low P, rainfall"
+6,20.4,67.9,22.2,20.2,28.6,5.7,115.7,141,"kidneybeans (100), pigeonpeas (32), chickpea (5), lentil (4)",4,"low N, K, temperature, humidity, ph"
+7,82.0,43.2,37.9,24.7,76.3,6.6,196.3,291,"rice (100), jute (100), coffee (72), papaya (18)",5,"high N, rainfall"
+8,20.4,43.6,24.8,30.6,49.6,5.5,99.4,186,"mango (89), pigeonpeas (55), mothbeans (42)",3,"high temperature; low N, humidity, ph"
+9,40.4,68.0,79.8,18.9,16.9,7.4,79.9,95,chickpea (95),1,"high K, ph; low temperature, humidity"

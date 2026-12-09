@@ -1,0 +1,255 @@
+module,model,split,metric,value
+classification,Gaussian NB,cv_train,macro_f1_mean,0.99479355893149
+classification,KNN,cv_train,macro_f1_mean,0.9669312317260108
+classification,Decision Tree,cv_train,macro_f1_mean,0.9837226870686269
+classification,Random Forest,cv_train,macro_f1_mean,0.9947952175538383
+classification,Gradient Boosting,cv_train,macro_f1_mean,0.9850014990385713
+classification,XGBoost,cv_train,macro_f1_mean,0.9941500389776252
+classification,Gaussian NB,validation,accuracy,0.9939393939393939
+classification,Gaussian NB,validation,macro_precision,0.9943181818181818
+classification,Gaussian NB,validation,macro_recall,0.993939393939394
+classification,Gaussian NB,validation,macro_f1,0.9939326524421074
+classification,Gaussian NB,validation,weighted_f1,0.9939326524421075
+classification,KNN,validation,accuracy,0.9818181818181818
+classification,KNN,validation,macro_precision,0.9837121212121211
+classification,KNN,validation,macro_recall,0.9818181818181819
+classification,KNN,validation,macro_f1,0.9817196129563407
+classification,KNN,validation,weighted_f1,0.9817196129563405
+classification,Decision Tree,validation,accuracy,0.9757575757575757
+classification,Decision Tree,validation,macro_precision,0.9760218947718949
+classification,Decision Tree,validation,macro_recall,0.9757575757575757
+classification,Decision Tree,validation,macro_f1,0.9755100665000555
+classification,Decision Tree,validation,weighted_f1,0.9755100665000555
+classification,Random Forest,validation,accuracy,0.990909090909091
+classification,Random Forest,validation,macro_precision,0.9914772727272727
+classification,Random Forest,validation,macro_recall,0.990909090909091
+classification,Random Forest,validation,macro_f1,0.9908989786631611
+classification,Random Forest,validation,weighted_f1,0.9908989786631611
+classification,Gradient Boosting,validation,accuracy,0.9848484848484849
+classification,Gradient Boosting,validation,macro_precision,0.9859402852049911
+classification,Gradient Boosting,validation,macro_recall,0.9848484848484849
+classification,Gradient Boosting,validation,macro_f1,0.984814687074142
+classification,Gradient Boosting,validation,weighted_f1,0.9848146870741421
+classification,XGBoost,validation,accuracy,0.9878787878787879
+classification,XGBoost,validation,macro_precision,0.9889705882352942
+classification,XGBoost,validation,macro_recall,0.9878787878787879
+classification,XGBoost,validation,macro_f1,0.987844990104445
+classification,XGBoost,validation,weighted_f1,0.987844990104445
+classification,Gaussian NB,test,accuracy,0.990909090909091
+classification,Gaussian NB,test,macro_precision,0.9918114973262032
+classification,Gaussian NB,test,macro_recall,0.990909090909091
+classification,Gaussian NB,test,macro_f1,0.9908786638833913
+classification,Gaussian NB,test,weighted_f1,0.9908786638833913
+classification,Gaussian NB,test,acc_ci_low,0.9818181818181818
+classification,Gaussian NB,test,acc_ci_high,1.0
+classification,Gaussian NB,test,macro_f1_ci_low,0.9792216287415434
+classification,Gaussian NB,test,macro_f1_ci_high,1.0
+classification,KNN,test,accuracy,0.9727272727272728
+classification,KNN,test,macro_precision,0.9749108734402853
+classification,KNN,test,macro_recall,0.9727272727272727
+classification,KNN,test,macro_f1,0.9724233234939575
+classification,KNN,test,weighted_f1,0.9724233234939574
+classification,KNN,test,acc_ci_low,0.9545454545454546
+classification,KNN,test,acc_ci_high,0.990909090909091
+classification,KNN,test,macro_f1_ci_low,0.950910933979454
+classification,KNN,test,macro_f1_ci_high,0.9892081282206063
+classification,Decision Tree,test,accuracy,0.9818181818181818
+classification,Decision Tree,test,macro_precision,0.9828829258976317
+classification,Decision Tree,test,macro_recall,0.9818181818181819
+classification,Decision Tree,test,macro_f1,0.9817776425465524
+classification,Decision Tree,test,weighted_f1,0.9817776425465524
+classification,Decision Tree,test,acc_ci_low,0.9666666666666667
+classification,Decision Tree,test,acc_ci_high,0.9939393939393939
+classification,Decision Tree,test,macro_f1_ci_low,0.9641009920744421
+classification,Decision Tree,test,macro_f1_ci_high,0.9944875955765081
+classification,Random Forest,test,accuracy,0.996969696969697
+classification,Random Forest,test,macro_precision,0.9971590909090909
+classification,Random Forest,test,macro_recall,0.996969696969697
+classification,Random Forest,test,macro_f1,0.9969663262210537
+classification,Random Forest,test,weighted_f1,0.9969663262210536
+classification,Random Forest,test,acc_ci_low,0.9908333333333333
+classification,Random Forest,test,acc_ci_high,1.0
+classification,Random Forest,test,macro_f1_ci_low,0.989090909090909
+classification,Random Forest,test,macro_f1_ci_high,1.0
+classification,Gradient Boosting,test,accuracy,1.0
+classification,Gradient Boosting,test,macro_precision,1.0
+classification,Gradient Boosting,test,macro_recall,1.0
+classification,Gradient Boosting,test,macro_f1,1.0
+classification,Gradient Boosting,test,weighted_f1,1.0
+classification,Gradient Boosting,test,acc_ci_low,1.0
+classification,Gradient Boosting,test,acc_ci_high,1.0
+classification,Gradient Boosting,test,macro_f1_ci_low,1.0
+classification,Gradient Boosting,test,macro_f1_ci_high,1.0
+classification,XGBoost,test,accuracy,0.9939393939393939
+classification,XGBoost,test,macro_precision,0.9943181818181818
+classification,XGBoost,test,macro_recall,0.993939393939394
+classification,XGBoost,test,macro_f1,0.9939326524421074
+classification,XGBoost,test,weighted_f1,0.9939326524421075
+classification,XGBoost,test,acc_ci_low,0.9848484848484849
+classification,XGBoost,test,acc_ci_high,1.0
+classification,XGBoost,test,macro_f1_ci_low,0.983420650353385
+classification,XGBoost,test,macro_f1_ci_high,1.0
+classification,NB vs KNN,test,mcnemar_p,0.0703125
+classification,Gaussian NB,test,macro_roc_auc_ovr,0.9999615199615199
+classification,KNN,test,macro_roc_auc_ovr,0.9935497835497835
+classification,Decision Tree,test,macro_roc_auc_ovr,0.9904761904761904
+classification,Random Forest,test,macro_roc_auc_ovr,1.0
+classification,Gradient Boosting,test,macro_roc_auc_ovr,1.0
+classification,XGBoost,test,macro_roc_auc_ovr,0.9999615199615199
+regression,Historical median baseline,validation,MAE,1.1932601777375202
+regression,Historical median baseline,validation,RMSE,4.723428059845915
+regression,Historical median baseline,validation,R2,0.8665823622252427
+regression,Historical median baseline,validation,R2_log,0.9148026396172009
+regression,Historical median baseline,validation,MdAPE_pct,19.999999999999996
+regression,Linear Regression,validation,MAE,1.8237858934964792
+regression,Linear Regression,validation,RMSE,6.304174352817372
+regression,Linear Regression,validation,R2,0.7623405607070348
+regression,Linear Regression,validation,R2_log,0.867770466631304
+regression,Linear Regression,validation,MdAPE_pct,31.816089034075823
+regression,Random Forest,validation,MAE,1.1106939428167641
+regression,Random Forest,validation,RMSE,4.440546349615215
+regression,Random Forest,validation,R2,0.8820843494004651
+regression,Random Forest,validation,R2_log,0.9369357599483843
+regression,Random Forest,validation,MdAPE_pct,16.812148418973656
+regression,HistGradientBoosting,validation,MAE,1.1338079718452527
+regression,HistGradientBoosting,validation,RMSE,4.255297039277554
+regression,HistGradientBoosting,validation,R2,0.8917174688589621
+regression,HistGradientBoosting,validation,R2_log,0.9382942501184319
+regression,HistGradientBoosting,validation,MdAPE_pct,17.560955686010637
+regression,XGBoost,validation,MAE,1.1073612658642198
+regression,XGBoost,validation,RMSE,4.302949984509009
+regression,XGBoost,validation,R2,0.8892786856175279
+regression,XGBoost,validation,R2_log,0.938343400985534
+regression,XGBoost,validation,MdAPE_pct,17.37732422712776
+regression,Historical median baseline,test,MAE,1.0964958629345845
+regression,Historical median baseline,test,RMSE,4.271770804807429
+regression,Historical median baseline,test,R2,0.8966812693355356
+regression,Historical median baseline,test,R2_log,0.9366876350040616
+regression,Historical median baseline,test,MdAPE_pct,18.603024882094644
+regression,Linear Regression,test,MAE,1.6974770574092042
+regression,Linear Regression,test,RMSE,5.826340043760946
+regression,Linear Regression,test,R2,0.8077993592671999
+regression,Linear Regression,test,R2_log,0.8911482739622267
+regression,Linear Regression,test,MdAPE_pct,30.444436754551663
+regression,Random Forest,test,MAE,1.0367499199195533
+regression,Random Forest,test,RMSE,3.957807621310312
+regression,Random Forest,test,R2,0.9113104326361283
+regression,Random Forest,test,R2_log,0.9494679711008799
+regression,Random Forest,test,MdAPE_pct,16.508194017521678
+regression,HistGradientBoosting,test,MAE,1.158495334263719
+regression,HistGradientBoosting,test,RMSE,4.41381391667935
+regression,HistGradientBoosting,test,R2,0.889696011928008
+regression,HistGradientBoosting,test,R2_log,0.9460959455823778
+regression,HistGradientBoosting,test,MdAPE_pct,17.862372546985362
+regression,XGBoost,test,MAE,1.0734548635450352
+regression,XGBoost,test,RMSE,4.01082876058488
+regression,XGBoost,test,R2,0.908918239496209
+regression,XGBoost,test,R2_log,0.9473769126300702
+regression,XGBoost,test,MdAPE_pct,17.396557103710535
+regression,Historical median baseline,test_unfiltered,MAE,1.1846323517308615
+regression,Historical median baseline,test_unfiltered,RMSE,4.660593413885572
+regression,Historical median baseline,test_unfiltered,R2,0.8763347404660303
+regression,Historical median baseline,test_unfiltered,R2_log,0.9144318474024151
+regression,Historical median baseline,test_unfiltered,MdAPE_pct,18.87239008417449
+regression,Linear Regression,test_unfiltered,MAE,1.8052057959809615
+regression,Linear Regression,test_unfiltered,RMSE,6.1377311658254365
+regression,Linear Regression,test_unfiltered,R2,0.7855228630331433
+regression,Linear Regression,test_unfiltered,R2_log,0.8651049733012007
+regression,Linear Regression,test_unfiltered,MdAPE_pct,30.75801188471563
+regression,Random Forest,test_unfiltered,MAE,1.0984520588720204
+regression,Random Forest,test_unfiltered,RMSE,4.135919510547425
+regression,Random Forest,test_unfiltered,R2,0.9026111055676128
+regression,Random Forest,test_unfiltered,R2_log,0.9328476018089628
+regression,Random Forest,test_unfiltered,MdAPE_pct,16.707453612694888
+regression,HistGradientBoosting,test_unfiltered,MAE,1.2100988590190511
+regression,HistGradientBoosting,test_unfiltered,RMSE,4.531929930813187
+regression,HistGradientBoosting,test_unfiltered,R2,0.8830684646662166
+regression,HistGradientBoosting,test_unfiltered,R2_log,0.9318275989197212
+regression,HistGradientBoosting,test_unfiltered,MdAPE_pct,18.04478215966515
+regression,XGBoost,test_unfiltered,MAE,1.1368560273624158
+regression,XGBoost,test_unfiltered,RMSE,4.218539120966098
+regression,XGBoost,test_unfiltered,R2,0.898681339170618
+regression,XGBoost,test_unfiltered,R2_log,0.9308834891615156
+regression,XGBoost,test_unfiltered,MdAPE_pct,17.605835228099437
+regression,XGBoost (without rainfall),test_rainfall_subset,MAE,1.1278320589350759
+regression,XGBoost (without rainfall),test_rainfall_subset,RMSE,4.27793043645022
+regression,XGBoost (without rainfall),test_rainfall_subset,R2,0.8964511238413841
+regression,XGBoost (without rainfall),test_rainfall_subset,R2_log,0.9423209442385955
+regression,XGBoost (without rainfall),test_rainfall_subset,MdAPE_pct,17.58113651149041
+regression,XGBoost (with state-year rainfall),test_rainfall_subset,MAE,1.153415713650225
+regression,XGBoost (with state-year rainfall),test_rainfall_subset,RMSE,4.273456939422999
+regression,XGBoost (with state-year rainfall),test_rainfall_subset,R2,0.896667575883098
+regression,XGBoost (with state-year rainfall),test_rainfall_subset,R2_log,0.9450508345069968
+regression,XGBoost (with state-year rainfall),test_rainfall_subset,MdAPE_pct,17.832083625831192
+clustering,KMeans agro-climatic k=2,all_records,silhouette,0.4168458131187345
+clustering,KMeans agro-climatic k=3,all_records,silhouette,0.2518637956538092
+clustering,KMeans agro-climatic k=4,all_records,silhouette,0.25526916389002857
+clustering,KMeans agro-climatic k=5,all_records,silhouette,0.2924747941597334
+clustering,KMeans agro-climatic k=6,all_records,silhouette,0.30444585026804877
+clustering,KMeans agro-climatic k=7,all_records,silhouette,0.3332518760723474
+clustering,KMeans agro-climatic k=8,all_records,silhouette,0.3265725788326684
+clustering,KMeans agro-climatic k=9,all_records,silhouette,0.3322043722497701
+clustering,KMeans agro-climatic k=10,all_records,silhouette,0.34877213369511195
+clustering,KMeans agro-climatic k=11,all_records,silhouette,0.34697340337632343
+clustering,KMeans agro-climatic k=12,all_records,silhouette,0.33545180719803636
+clustering,"KMeans agro-climatic k=10 (fine, post hoc)",all_records,ARI_vs_crop,0.44136226991183075
+clustering,"KMeans agro-climatic k=10 (fine, post hoc)",all_records,NMI_vs_crop,0.7481625675309258
+clustering,KMeans district portfolio k=2,districts,silhouette,0.1904692786753871
+clustering,"KMeans district portfolio k=3 (fine, post hoc)",districts,silhouette,0.1858939569639709
+robustness,Decision Tree,test_missing_0.0,accuracy_mean,0.9818181818181818
+robustness,Gaussian NB,test_missing_0.0,accuracy_mean,0.990909090909091
+robustness,Gradient Boosting,test_missing_0.0,accuracy_mean,1.0
+robustness,KNN,test_missing_0.0,accuracy_mean,0.9727272727272728
+robustness,Random Forest,test_missing_0.0,accuracy_mean,0.996969696969697
+robustness,XGBoost,test_missing_0.0,accuracy_mean,0.9939393939393939
+robustness,Decision Tree,test_missing_0.1,accuracy_mean,0.823939393939394
+robustness,Gaussian NB,test_missing_0.1,accuracy_mean,0.8800000000000001
+robustness,Gradient Boosting,test_missing_0.1,accuracy_mean,0.8709090909090909
+robustness,KNN,test_missing_0.1,accuracy_mean,0.8639393939393939
+robustness,Random Forest,test_missing_0.1,accuracy_mean,0.9099999999999999
+robustness,XGBoost,test_missing_0.1,accuracy_mean,0.9206060606060606
+robustness,Decision Tree,test_missing_0.2,accuracy_mean,0.693939393939394
+robustness,Gaussian NB,test_missing_0.2,accuracy_mean,0.7775757575757576
+robustness,Gradient Boosting,test_missing_0.2,accuracy_mean,0.7627272727272727
+robustness,KNN,test_missing_0.2,accuracy_mean,0.7703030303030303
+robustness,Random Forest,test_missing_0.2,accuracy_mean,0.8024242424242424
+robustness,XGBoost,test_missing_0.2,accuracy_mean,0.8378787878787879
+robustness,Decision Tree,test_missing_0.3,accuracy_mean,0.5757575757575758
+robustness,Gaussian NB,test_missing_0.3,accuracy_mean,0.6751515151515152
+robustness,Gradient Boosting,test_missing_0.3,accuracy_mean,0.6463636363636364
+robustness,KNN,test_missing_0.3,accuracy_mean,0.6672727272727272
+robustness,Random Forest,test_missing_0.3,accuracy_mean,0.71
+robustness,XGBoost,test_missing_0.3,accuracy_mean,0.7351515151515151
+robustness,Decision Tree,test_noise_0.0,accuracy_mean,0.9818181818181818
+robustness,Gaussian NB,test_noise_0.0,accuracy_mean,0.990909090909091
+robustness,Gradient Boosting,test_noise_0.0,accuracy_mean,1.0
+robustness,KNN,test_noise_0.0,accuracy_mean,0.9727272727272728
+robustness,Random Forest,test_noise_0.0,accuracy_mean,0.996969696969697
+robustness,XGBoost,test_noise_0.0,accuracy_mean,0.9939393939393939
+robustness,Decision Tree,test_noise_0.05,accuracy_mean,0.95
+robustness,Gaussian NB,test_noise_0.05,accuracy_mean,0.99
+robustness,Gradient Boosting,test_noise_0.05,accuracy_mean,0.9333333333333333
+robustness,KNN,test_noise_0.05,accuracy_mean,0.9733333333333334
+robustness,Random Forest,test_noise_0.05,accuracy_mean,0.983939393939394
+robustness,XGBoost,test_noise_0.05,accuracy_mean,0.9584848484848486
+robustness,Decision Tree,test_noise_0.1,accuracy_mean,0.8912121212121212
+robustness,Gaussian NB,test_noise_0.1,accuracy_mean,0.9803030303030302
+robustness,Gradient Boosting,test_noise_0.1,accuracy_mean,0.8578787878787878
+robustness,KNN,test_noise_0.1,accuracy_mean,0.9660606060606061
+robustness,Random Forest,test_noise_0.1,accuracy_mean,0.9584848484848484
+robustness,XGBoost,test_noise_0.1,accuracy_mean,0.9048484848484849
+robustness,Decision Tree,test_noise_0.2,accuracy_mean,0.766060606060606
+robustness,Gaussian NB,test_noise_0.2,accuracy_mean,0.876969696969697
+robustness,Gradient Boosting,test_noise_0.2,accuracy_mean,0.7263636363636363
+robustness,KNN,test_noise_0.2,accuracy_mean,0.943030303030303
+robustness,Random Forest,test_noise_0.2,accuracy_mean,0.8572727272727272
+robustness,XGBoost,test_noise_0.2,accuracy_mean,0.7848484848484849
+robustness,Decision Tree,test_noise_0.3,accuracy_mean,0.6433333333333333
+robustness,Gaussian NB,test_noise_0.3,accuracy_mean,0.7487878787878788
+robustness,Gradient Boosting,test_noise_0.3,accuracy_mean,0.610909090909091
+robustness,KNN,test_noise_0.3,accuracy_mean,0.8912121212121212
+robustness,Random Forest,test_noise_0.3,accuracy_mean,0.7484848484848484
+robustness,XGBoost,test_noise_0.3,accuracy_mean,0.6924242424242424
+decision_support,Random Forest,test,top3_accuracy,1.0
+decision_support,Random Forest,test,coverage_at_threshold,0.9333333333333333
+decision_support,Random Forest,test,ECE,0.05437620650953985
